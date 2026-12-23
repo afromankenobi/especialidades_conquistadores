@@ -9,7 +9,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 
     {% comment %} Area color mapping {% endcomment %}
     {% case page.area_codigo %}
@@ -464,7 +464,7 @@
         td { border: 1pt solid #000; padding: 6pt; }
         tr:nth-child(even) { background: transparent; }
         img { max-width: 100%; page-break-inside: avoid; border: none; }
-        div[align="center"] { background: transparent; border: none; }
+        div[align="center"] { background: transparent; border: none; break-inside: avoid; }
         pre, code { background: #f5f5f5 !important; border: 1pt solid #ccc; page-break-inside: avoid; }
         blockquote { border-left: 3pt solid #3498db; background: transparent; color: #555; }
         img[src*="shields.io"], img[src*="badge"], img[src*="logo.svg"] { display: none !important; }

@@ -1,0 +1,298 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nudos y amarras · Pauta individual AR-040</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #edf2f0; color: #162522; font: 1rem/1.35 Arial, sans-serif; }
+    nav, .hoja { max-width: 56rem; margin: 1rem auto; }
+    nav, .titulo, .linea { display: flex; align-items: center; justify-content: space-between; gap: .6em; }
+    nav { padding: 0 1em; }
+    a, h2, thead, .titulo { color: #135742; }
+    button { border: 0; border-radius: .3em; font: inherit; color: white; background: #135742; padding: .5em .9em; cursor: pointer; }
+    .hoja { background: white; padding: 4%; }
+    .titulo { border-bottom: 2px solid; padding-bottom: .25em; }
+    .titulo strong, h1 { font-size: 1.3em; margin: 0; }
+    .titulo span { white-space: nowrap; }
+    h2 { margin: .8em 0 .25em; font-size: 1.1em; }
+    p { margin: .25em 0 .45em; }
+    label { display: flex; align-items: center; gap: .5em; min-height: 1.8em; }
+    input, textarea { margin: 0; color: inherit; font: inherit; }
+    input:not([type]), textarea { border: 0; border-bottom: 1px solid #637570; min-width: 0; flex: 1; }
+    input[type="checkbox"] { width: 1.1em; height: 1.1em; flex: none; accent-color: #135742; vertical-align: middle; }
+    .linea { margin: .4em 0; }
+    .linea label { flex: 1; min-width: 0; }
+    .linea .corto { flex: 0 0 13em; }
+    .doble { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1em; }
+    .doble .linea label { flex: none; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { padding: .3em; border: 1px solid #879893; text-align: center; }
+    th[scope="row"] { text-align: left; font-weight: normal; }
+    th[scope="rowgroup"] { font-size: .95em; }
+    .nudos { font-size: .95em; }
+    .nudos tbody + tbody { border-top: 2px solid #3d534b; }
+    .notas { display: block; margin-top: .8em; font-weight: bold; }
+    textarea { display: block; width: 100%; border: 1px solid #879893; margin-top: .3em; font-weight: normal; resize: vertical; }
+    @media screen {
+      .tabla { overflow-x: auto; }
+      .nudos { min-width: 44rem; }
+      input[type="checkbox"] { width: 1.4rem; height: 1.4rem; cursor: pointer; }
+      label { min-height: 2em; }
+    }
+    @media screen and (max-width: 42rem) {
+      .doble { display: block; }
+      .hoja > .linea { display: block; }
+      .titulo { flex-wrap: wrap; }
+    }
+    @page { size: A4; margin: 10mm 12mm; }
+    @media print {
+      nav { display: none; }
+      body { background: white; color: black; font-size: 11pt; line-height: 1.22; }
+      .hoja { margin: 0; padding: 0; max-width: none; }
+      .hoja + .hoja { break-before: page; }
+      input[type="checkbox"] {
+        appearance: none; border: 1px solid #222; border-radius: 2px;
+        width: 4mm; height: 4mm; text-align: center;
+      }
+      input[type="checkbox"]:checked::after { content: "×"; display: block; font: bold 12pt/3.4mm Arial, sans-serif; }
+      textarea { resize: none; }
+      .nudos { font-size: 9.5pt; }
+      .nudos th, .nudos td { padding: .5mm 1mm; height: 6mm; }
+    }
+  </style>
+</head>
+<body>
+  <nav aria-label="Acciones">
+    <a href="nudos_y_amarras.html">Volver a la guía</a>
+    <button type="button" onclick="window.print()">Imprimir pauta</button>
+  </nav>
+  {% capture datos %}
+    <div class="linea">
+      <label>Nombre <input name="nombre"></label>
+      <label class="corto">Fecha <input></label>
+    </div>
+  {% endcapture %}
+  <main>
+    <section class="hoja" aria-label="Conceptos y materiales">
+      <header class="titulo">
+        <h1>Nudos y amarras · Pauta individual</h1>
+        <span>AR-040 · 1 de 3</span>
+      </header>
+      {{ datos }}
+      <div class="linea">
+        <label>Club <input></label>
+        <label>Evalúa <input></label>
+      </div>
+      <p>Marca lo que observaste en cada conquistador. Deja en blanco lo que falta revisar y anota qué conviene practicar. Esta pauta de apoyo acompaña los requisitos de la DSA.</p>
+
+      <h2>1 · Define cada término con sus palabras</h2>
+      <div class="doble">
+        <div>
+          <label><input type="checkbox"> a) Seno</label>
+          <label><input type="checkbox"> b) Punta corrediza</label>
+          <label><input type="checkbox"> c) Fijo o cuerda restante</label>
+          <label><input type="checkbox"> d) Nudo superior</label>
+          <label><input type="checkbox"> e) Nudo con lazo corredizo</label>
+        </div>
+        <div>
+          <label><input type="checkbox"> f) Vuelta</label>
+          <label><input type="checkbox"> g) Curva</label>
+          <label><input type="checkbox"> h) Amarra</label>
+          <label><input type="checkbox"> i) Unión de cuerdas</label>
+          <label><input type="checkbox"> j) Chicote (punta de trabajo)</label>
+        </div>
+      </div>
+
+      <h2>2 · Conservación de las cuerdas</h2>
+      <label><input type="checkbox"> Explica cómo revisar, limpiar, secar y guardar una cuerda y qué hacer si detecta daños.</label>
+
+      <h2>3 · Cuerda estática y cuerda dinámica</h2>
+      <label><input type="checkbox"> Describe cómo difieren al tensarse y al recibir un tirón.</label>
+      <p>Indica al menos tres usos de cada tipo. Anota los ejemplos que dio.</p>
+      <div class="doble">
+        {% assign tipos = 'Estática|Dinámica' | split: '|' %}
+        {% for tipo in tipos %}
+          <div>
+            <strong>{{ tipo }}</strong>
+            {% for i in (1..3) %}
+              <div class="linea">
+                <label><input type="checkbox" aria-label="{{ tipo }}, uso {{ i }}"> Uso {{ i }}</label>
+                <input aria-label="Ejemplo {{ i }} de cuerda {{ tipo | downcase }}">
+              </div>
+            {% endfor %}
+          </div>
+        {% endfor %}
+      </div>
+
+      <h2 id="materiales">4 · Identifica los materiales y presenta su informe</h2>
+      <div class="tabla">
+        <table aria-labelledby="materiales">
+          <thead>
+            <tr>
+              <th scope="col">Material</th>
+              <th scope="col" id="identifica">Lo identifica</th>
+              <th scope="col" id="favor">Ventajas en el informe</th>
+              <th scope="col" id="contra">Desventajas en el informe</th>
+            </tr>
+          </thead>
+          <tbody>
+          {% assign materiales = 'a) Poliéster|b) Sisal|c) Nylon (nailon)|d) Polipropileno' | split: '|' %}
+          {% for material in materiales %}
+            <tr>
+              <th scope="row" id="m{{ forloop.index }}">{{ material }}</th>
+              <td><input type="checkbox" aria-labelledby="m{{ forloop.index }} identifica"></td>
+              <td><input type="checkbox" aria-labelledby="m{{ forloop.index }} favor"></td>
+              <td><input type="checkbox" aria-labelledby="m{{ forloop.index }} contra"></td>
+            </tr>
+          {% endfor %}
+          </tbody>
+        </table>
+      </div>
+
+      <h2>5 · Uso de cuerdas sintéticas</h2>
+      <div class="doble">
+        <label><input type="checkbox"> Explica sus ventajas.</label>
+        <label><input type="checkbox"> Explica sus desventajas.</label>
+      </div>
+
+      <h2>6 · La cuerda en el texto bíblico</h2>
+      <label><input type="checkbox"> Identifica el cordón al que se refiere la pregunta bíblica del manual.</label>
+      <div class="doble">
+        <label><input type="checkbox"> Cita el libro.</label>
+        <div class="doble">
+          <label><input type="checkbox"> Cita el capítulo.</label>
+          <label><input type="checkbox"> Cita el versículo.</label>
+        </div>
+      </div>
+      <label class="notas">Observaciones y práctica pendiente<textarea rows="4"></textarea></label>
+    </section>
+
+    <section class="hoja" aria-label="Trabajo con cuerdas y amarras">
+      <header class="titulo">
+        <strong>Nudos y amarras · Taller práctico</strong>
+        <span>AR-040 · 2 de 3</span>
+      </header>
+      {{ datos }}
+      <p>Observa cómo trabaja cada participante. Usa objetos livianos en la mesa o a ras de suelo. Nadie debe subirse a las estructuras ni quedar sujeto a una cuerda.</p>
+
+      <h2>7 · Realiza cada trabajo en una cuerda</h2>
+      <label><input type="checkbox"> a) Empalme corto. Entrelaza los cordones de ambos extremos.</label>
+      <label><input type="checkbox"> b) Ojo de águila. Forma una gaza fija al empalmar el chicote en el firme.</label>
+      <label><input type="checkbox"> c) Piña acollador. Vuelve a tejer los tres cordones en el firme según el modelo del taller.</label>
+      <label><input type="checkbox"> d) «Un remate piña de rosa doble un nudo de Mathew Walker».</label>
+      <p>El texto de 7d es ambiguo. Antes de marcarlo, registra el criterio que confirmó tu campo (asociación o misión) y comprueba la ejecución según ese criterio.</p>
+      <label>Criterio confirmado y fuente <input></label>
+      <label><input type="checkbox"> e) Piña simple. Entrelaza los cordones y ajusta la piña de forma pareja.</label>
+      <label><input type="checkbox"> f) Cola de puerco. Orienta los cordones hacia el firme en el modelo del taller.</label>
+
+      <h2>8 · Fabrica dos cuerdas de 2 m cada una</h2>
+      <p>Puede usar material de la naturaleza o cuerda ya fabricada. Mide cada pieza terminada.</p>
+      <div class="linea">
+        <label><input type="checkbox"> a) Hace una cuerda de tres hilos de 2 m.</label>
+        <label class="corto">Medida <input> m</label>
+      </div>
+      <div class="linea">
+        <label><input type="checkbox"> b) Hace una cuerda con trenzado triple de 2 m.</label>
+        <label class="corto">Medida <input> m</label>
+      </div>
+
+      <h2>9 · Describe al menos tres plantas que sirven para fabricar cuerdas</h2>
+      <p>Anota las plantas descritas. Marca cada una cuando explique qué material aporta.</p>
+      {% for i in (1..3) %}
+      <div class="linea">
+        <label>Planta {{ i }} <input></label>
+        <label class="corto"><input type="checkbox"> Describe la planta {{ i }}.</label>
+      </div>
+      {% endfor %}
+
+      <h2>11 · Ejecuta las cinco amarras y deja las uniones firmes</h2>
+      <label><input type="checkbox"> a) Cuadrada. Mantiene los palos en ángulo recto.</label>
+      <label><input type="checkbox"> b) Diagonal. Junta las piezas con vueltas en las dos diagonales.</label>
+      <label><input type="checkbox"> c) Paralela o redonda. Sujeta dos palos juntos, uno al lado del otro.</label>
+      <label><input type="checkbox"> d) Continua simple. Sujeta todos los travesaños con un chicote.</label>
+      <label><input type="checkbox"> e) Continua doble. Cruza los dos ramales bajo cada unión en el modelo del taller.</label>
+
+      <h2>12 · Cuadro de nudos</h2>
+      <div class="linea">
+        <label><input type="checkbox"> Hizo un cuadro con al menos 25 nudos.</label>
+        <label class="corto">Total en el cuadro <input></label>
+      </div>
+      <p>Evalúa por separado la ejecución de memoria del requisito 10 en la hoja 3.</p>
+      <label class="notas">Observaciones y práctica pendiente<textarea rows="3"></textarea></label>
+    </section>
+
+    <section class="hoja" aria-label="Demostraciones e informe de nudos">
+      <header class="titulo">
+        <strong>Nudos y amarras · Registro de nudos</strong>
+        <span>AR-040 · 3 de 3</span>
+      </header>
+      {{ datos }}
+      <h2 id="registro">10 · Hace de memoria al menos 20 nudos de la lista</h2>
+      <p>Marca cada destreza por separado. En «Informe», verifica que describa el nudo, su uso y sus limitaciones. Cuenta al menos 20 filas completas, sin repetir un nudo por tener varios nombres.</p>
+      <p>Usa solo objetos livianos sobre la mesa. Nunca pongas un lazo en una persona.</p>
+      <div class="tabla" tabindex="0" role="region" aria-label="Registro de los 31 nudos">
+        <table class="nudos" aria-labelledby="registro">
+          <thead>
+            <tr>
+              <th scope="col">Familia</th>
+              <th scope="col">Nudo</th>
+              <th scope="col" id="memoria">Memoria</th>
+              <th scope="col" id="nombre">Nombre</th>
+              <th scope="col" id="uso">Uso</th>
+              <th scope="col" id="limites">Límites</th>
+              <th scope="col" id="informe">Informe</th>
+            </tr>
+          </thead>
+          {% capture lista %}
+            Elementales|Simple|Ocho|Fraile;
+            Unión|Llano / verdadero / derecho|Grupo de calabrote o Carrick|Grupo de calabrote doble|Pescador|Pescador doble|Cazador o Hunter|Falso|Cirujano;
+            Anclaje|Ancla|Constrictor|Vuelta de ballestrinque|As de guía corredizo|Corredizo|Vuelta de braza|Vuelta redonda;
+            Salvamento|As de guía / bolina|As de guía doble|Mariposa|Prusik|Silla de bombero|Dinámico / media vuelta de ballestrinque / UIAA / HMS;
+            Izamiento|Dogal de verdugo / de la horca|Vuelta de gato / zarpa de gato|Vuelta de escota;
+            Ornamentales|Cuadrado|Encapilladura;
+            Sujetar|Único;
+            Acortamiento|Margarita
+          {% endcapture %}
+          {% assign familias = lista | split: ';' %}
+          {% assign columnas = 'memoria nombre uso limites informe' | split: ' ' %}
+          {% assign numero = 0 %}
+          {% for familia in familias %}
+            {% assign grupo = familia | strip | split: '|' %}
+            <tbody>
+              {% for nudo in grupo offset:1 %}
+                {% assign numero = numero | plus: 1 %}
+                <tr>
+                  {% if forloop.first %}
+                    <th scope="rowgroup" rowspan="{{ grupo.size | minus: 1 }}">{{ grupo.first }}</th>
+                  {% endif %}
+                  <th scope="row" id="n{{ numero }}">{{ numero | prepend: '0' | slice: -2, 2 }} · {{ nudo }}</th>
+                  {% for columna in columnas %}
+                    <td><input type="checkbox" aria-labelledby="n{{ numero }} {{ columna }}"></td>
+                  {% endfor %}
+                </tr>
+              {% endfor %}
+            </tbody>
+          {% endfor %}
+        </table>
+      </div>
+      <div class="linea">
+        <label>De memoria <input></label>
+        <label>Filas completas <input></label>
+        <label>Evalúa <input></label>
+      </div>
+      <label class="notas">Observaciones y práctica pendiente<textarea rows="2"></textarea></label>
+    </section>
+  </main>
+  <script>
+    const nombres = document.querySelectorAll('input[name="nombre"]');
+    nombres.forEach(campo => campo.addEventListener('input', () => {
+      nombres.forEach(otro => { if (otro !== campo) otro.value = campo.value; });
+    }));
+  </script>
+</body>
+</html>

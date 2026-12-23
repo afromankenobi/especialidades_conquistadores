@@ -1,203 +1,123 @@
-# Mapeo de Requisitos - Nudos y Amarras (AR-040)
+# AR-040 · Revisión y matriz de trazabilidad
 
-## Objetivo del documento
-Este documento es INTERNO y NO se publica. Sirve para validar que todos los requisitos del Manual DSA están cubiertos en el manual narrativo estilo GO!.
+Documento interno del proyecto. La [guía de instrucción](../../especialidades/AR/nudos_y_amarras.md) y la [pauta individual](../../especialidades/AR/nudos_y_amarras_pauta.html) se generan con Jekyll. Esta matriz permite auditar la cobertura y localizar las dudas de interpretación.
 
----
+## Base de la revisión
 
-## Requisito DSA 1: Definir términos (seno, punta corrediza, parte fija, etc.)
-**Estado:** ⏳ Pendiente
-**Ubicación en manual GO!:** Sección "VOCABULARIO ESENCIAL - ¡Apréndelo!"
-**Conceptos a incluir:**
-- Seno (lazo que resulta al dar vuelta la soga sobre sí misma)
-- Punta corrediza (parte suelta de utilidad secundaria)
-- Parte fija de un cabo (resto de la soga respecto a chicote)
-- Nudo superior (primer nudo en parte superior de estructura)
-- Nudo con lazo corredizo (ajustable)
-- Giro/Vuelta (vuelta que se ajusta consigo misma)
-- Curva (forma dada a la cuerda al unirla en sí misma)
-- Amarra (unión de objetos mediante cuerdas)
-- Unión de cuerdas/Empalme (unión de dos cuerdas por hebras)
-- Chicote (extremos de cuerda)
+- **División Sudamericana, Ministerio de Conquistadores.** [Manual de Especialidades del Club de Conquistadores, edición en español de 2013](https://adventistasloscreadores.com/wp-content/uploads/2023/05/Manual-de-especialidades.pdf#page=378). La copia alojada en Temuco incluye a la Unión Chilena en los créditos. Ver pp. 3, 4 y 6 del PDF para entidad, edición y año, p. 8 para evaluación y pp. 378 y 379 para la ficha. **Nudos y amarras, Actividades Recreativas, AR 040, nivel 1, Asociación General, 1975**. El año de creación y la fecha de edición son distintos.
+- **Cotejo visual.** Las dos páginas de requisitos coinciden con el [fascículo de Actividades Recreativas del repositorio, pp. 52 y 53](../../pdfs/Actividades%20Recreativas_pdfa.pdf#page=52). La [página de la DSA del 5 de agosto de 2015](https://www.adventistas.org/es/conquistadores/manual-de-especialidades/) anuncia el manual actualizado hasta 2015. El fascículo aislado carece de colofón que permita fechar esa copia. No se pudo confirmar que 2013 sea la última edición aplicable hoy en Chile ni identificar una disposición chilena que modifique esta ficha. Se conserva la edición en español comprobada, sin trasladar requisitos de otra División.
+- **Evaluación.** [Manual Administrativo del Club de Conquistadores, DSA](https://downloads.adventistas.org/es/conquistadores/manuales-y-guias/pdf-manual-administrativo-del-clube-de-conquistadores/), edición de 2013, portal del 5 de marzo de 2021, §§ 4.2.1 a 4.2.3, pp. impresas 120 a 127. Todos los requisitos deben cumplirse. El joven realiza las prácticas y lleva un registro escrito. Se evalúan teoría y práctica según su peso. La aprobación del examen, la firma del instructor en el registro o certificado y la evaluación y firma regional o distrital corresponden al procedimiento oficial. La distribución sugerida de preguntas por dificultad no es una nota mínima. La ficha no fija porcentaje, número de preguntas, velocidad ni una sesión única.
+- **Duración.** La [filosofía de la DSA, 2015](https://www.adventistas.org/es/conquistadores/filosofia-de-las-especialidades/) propone terminar en menos de tres meses. Los once encuentros de la guía, los materiales, las variantes explicadas y las señales observables son propuestas didácticas.
 
----
+## Qué se corrigió y por qué
 
-## Requisito DSA 2: Conocer cuidados para mantener una cuerda
-**Estado:** ⏳ Pendiente
-**Ubicación en manual GO!:** Sección "CUIDANDO TU CUERDA - Como un escalador profesional"
-**Conceptos a incluir:**
-- No pisarlas
-- Limpiar eliminando barro sin productos agresivos
-- Lavar a mano, secar al aire protegido del sol
-- Guardar lejos de químicos, calor, objetos cortantes
-- Cortar/sustituir ante mínima duda de daño
-- Sellar térmicamente extremos de cuerdas sintéticas
+1. El mapeo anterior daba por completada la cobertura. Faltaban los tres usos por tipo, los informes de 4 y 10, la piña acollador y el calabrote doble. El pescador y el pescador doble ahora tienen demostraciones distintas. Se eliminó la cuota por estación y el mínimo de tamaño del tablero.
+2. Se conservan el consejero, la Serie Campismo, cinco fases, el devocional, el taller y el cuadro. Se revisaron [Campamento III](../../especialidades/AR/campamento_iii.md) y la [pauta de respuestas de Pionerismo](../../jvargas/AR/pionerismo.md). No hay guía de instrucción de Pionerismo en esta rama. El trípode, el puente y otras actividades de esas especialidades no se suman a AR-040.
+3. El parche técnico ya estaba aplicado al inicio. Se mantienen la separación entre práctica y protección personal, las diferencias entre normas, el retiro por daños y las cautelas sobre resistencia, flotación y humedad. Se quitaron porcentajes universales, la identificación por color u olor, la extracción de corteza y las pruebas de rotura. Los talleres usan modelos livianos y fibras disponibles en Chile.
+4. Se sustituyeron enlaces rotos, imágenes de otras maniobras y capturas de Knots 3D por enlaces a los modelos y dibujos históricos con atribución. Se separaron las dos variantes de amarra continua y se corrigió la redonda. En la plantilla de guías se escaparon los separadores de la URL de fuentes y se mantiene junto cada bloque de imagen y pie al imprimir.
 
----
+## Matriz de requisitos, actividad y evidencia
 
-## Requisito DSA 3: Diferencia cuerda estática vs dinámica + 3 usos c/u
-**Estado:** ⏳ Pendiente
-**Ubicación en manual GO!:** Sección "¿CONOCES? Tipos de cuerdas"
-**Conceptos a incluir:**
-- **Estáticas:** Casi no se elastecen (2% máx), fibras paralelas + manga, no torsión, para rescate/seguridad, puentes, tirolinas (9-12mm). NO para escalada/aseguramiento.
-- **Semi-estáticas:** Poliamida, resisten desgaste, para trabajos verticales
-- **Dinámicas:** Actúan como amortiguador, gran elasticidad, fibras trenzadas helicoidalmente, alta absorción impactos, para escalada (7.9-11mm). Tipos: simples, dobles, gemelas.
+Las letras corresponden a la ficha. Las filas sin letra desglosan las acciones de un mismo requisito. La numeración 01–31 es un índice local para seguir las opciones de R10. Los indicadores sirven para reconocer la ejecución. No añaden requisitos de aprobación.
 
-**Usos estáticas:** Puentes de cuerda, tirolinas, trabajos verticales
-**Usos dinámicas:** Escalada deportiva, montañismo, rescates con caídas
+### Pauta, hoja 1 · Conceptos y materiales
 
----
+| Ficha DSA | Guía y actividad | Evidencia que aporta cada joven |
+|---|---|---|
+| 1a. Seno | Fase 1, R1. Doblar un cordel. | Define el seno y distingue una U sin cruce. |
+| 1b. Punta corrediza | Fase 1, R1. Seguir la punta libre al anudar. | Explica el papel del extremo móvil. |
+| 1c. Fijo o cuerda restante | Fase 1, R1. Cambiar de extremo. | Define el firme respecto del tramo de trabajo. |
+| 1d. Nudo superior | Fase 1, R1. Formar el simple como modelo. | Define el término según la acepción contrastada. Véanse las dudas abajo. |
+| 1e. Nudo con lazo corredizo | Fase 1, R1. Ajustar el lazo a un tubo. | Explica por qué varía su tamaño. |
+| 1f. Vuelta | Fase 1, R1. Comparar A, B y C. | Define el rodeo alrededor del soporte. |
+| 1g. Curva | Fase 1, R1. Desviar la cuerda. | Explica el cambio de dirección. |
+| 1h. Amarra | Fase 1, R1. Sujetar dos varillas. | Define la unión de piezas mediante cuerda. |
+| 1i. Unión de cuerdas | Fase 1, R1. Juntar dos colores. | Define la unión de cabos y reconoce el empalme como un método. |
+| 1j. Chicote o punta de trabajo | Fase 1, R1. Marcar un extremo. | Define el extremo con que trabaja. |
+| 2. Conservación | Fase 1, R2. Inspección y tarjetas de barro, humedad y contaminación. | Explica cuidados, limpieza, secado, almacenamiento y cómo apartar una cuerda dudosa. |
+| 3. Diferencias | Fase 1, R3. Modelo de elongación y fichas de uso. | Compara alargamiento y función frente al impacto. |
+| 3. Estática | Fase 1, R3. Agrupar tarjetas. | Enumera al menos tres usos de la estática. |
+| 3. Dinámica | Fase 1, R3. Agrupar tarjetas. | Enumera al menos tres usos de la dinámica. |
+| 4a. Poliéster | Fase 1, R4. Reconocer y comprobar la muestra. | Identifica el poliéster e informa por escrito ventajas y desventajas de uso. |
+| 4b. Sisal | Fase 1, R4. Comparar textura y humedad. | Identifica el sisal e informa por escrito ventajas y desventajas de uso. |
+| 4c. Nylon | Fase 1, R4. Contrastar extensión y absorción. | Identifica el nailon e informa por escrito ventajas y desventajas de uso. |
+| 4d. Polipropileno | Fase 1, R4. Comprobar composición con etiqueta. | Identifica el polipropileno e informa por escrito ventajas y desventajas de uso. |
+| 5. Ventajas de una sintética | Fase 1, R5. Elegir cordel para un tendedero. | Justifica beneficios de la fibra elegida. |
+| 5. Desventajas de una sintética | Fase 1, R5. Comparar el agarre en una maqueta. | Explica límites frente a otra opción. |
+| 6. Cuerda de la pregunta bíblica | Fase 2, R6. Leer el pasaje y colaborar. | Identifica el cordón de tres dobleces en la imagen bíblica. |
+| 6. Cita | Fase 2, R6. Localizar el texto. | Cita libro, capítulo y versículo, cada uno con casilla propia. |
 
-## Requisito DSA 4: Identificar tipos de sogas (poliéster, sisal, nylon, polipropileno)
-**Estado:** ⏳ Pendiente
-**Ubicación en manual GO!:** Sección "MATERIALES - ¿De qué está hecha tu cuerda?"
-**Conceptos a incluir:**
-- **Poliéster:** Gran resistencia, compatible con otras fibras, para estáticas y capa de dinámicas
-- **Sisal:** Resistente, durable, estirable, para marina/agricultura, fibras lisas amarillas
-- **Nylon:** Superficie lisa/sedosa, enrosca fácil, no flota, fibra sintética, blanco o colores
-- **Polipropileno:** Amarillo generalmente, flota en agua, rígido/quebradizo, marino
+### Pauta, hoja 2 · Demostraciones y productos
 
----
+| Ficha DSA | Guía y actividad | Evidencia que aporta cada joven |
+|---|---|---|
+| 7a. Empalme corto | Fase 4, R7. Enfrentar y tejer dos extremos. | Entrelaza los cordones por ambos lados. |
+| 7b. Ojo de águila | Fase 4, R7. Doblar y empalmar en el firme. | Deja una gaza fija con los tres cordones integrados. |
+| 7c. Piña acollador | Fase 4, R7. Tejer de vuelta hacia el firme según la acepción indicada. | Ejecuta el remate con las tres puntas recogidas. Véase la variante abajo. |
+| 7d. Piña de rosa doble / Mathew Walker | Fase 4, R7. Comparar las dos formas y practicar en cuerda. | Pétalos con doble recorrido en la rosa o senos sucesivos en el Walker. **Pendiente la interpretación de la relación entre ambos**. Dejar constancia del criterio antes de cerrar el inciso. |
+| 7e. Piña simple | Fase 4, R7. Intercalar los cordones. | Ejecuta el modelo con salida hacia el extremo. |
+| 7f. Cola de puerco | Fase 4, R7. Invertir la salida. | Ejecuta el remate con los cordones orientados hacia el firme en la variante propuesta. |
+| 8. Material y cantidad | Fase 2, R8. Usar material natural **o** cuerda ya fabricada. | Fabrica personalmente dos piezas, una de cada tipo. |
+| 8a. Tres hilos | Fase 2, R8. Torcer las tres hebras y reunirlas a la inversa. | Presenta la primera cuerda terminada de 2 m. Anotar medida. |
+| 8b. Trenzado triple | Fase 2, R8. Alternar derecha e izquierda. | Presenta la segunda cuerda terminada de 2 m. Anotar medida. |
+| 9. Plantas | Fase 2, R9. Describir y asociar fotos con fibras. | Describe al menos tres plantas aptas para cordelería. Registrar cada descripción por separado. No exige recolección. |
+| 11a. Cuadrada | Fase 4, R11. Armar el marco. | Fija el cruce perpendicular y ajusta la unión. |
+| 11b. Diagonal | Fase 4, R11. Juntar los refuerzos. | Cierra el espacio y trabaja las dos diagonales. |
+| 11c. Paralela o redonda | Fase 4, R11. Prolongar una varilla. | Mantiene las piezas juntas, alineadas y sin deslizamiento. |
+| 11d. Continua simple | Fase 4, R11. Avanzar con un chicote. | Cada travesaño queda sujeto en la fila. |
+| 11e. Continua doble | Fase 4, R11. Avanzar con dos ramales. | Comprueba cada cruce por debajo del larguero. |
+| 12. Cuadro | Fase 5, R12. Preparar y montar los nudos. | Hace un cuadro con al menos 25 nudos. Registrar el total independientemente de R10. |
 
-## Requisito DSA 5: Ventajas/desventajas cuerda sintética + tipos de fibras
-**Estado:** ⏳ Pendiente
-**Ubicación en manual GO!:** Integrado en sección "MATERIALES"
-**Conceptos a incluir:**
-- **Ventajas sintéticas:** Mayor resistencia y durabilidad que naturales
-- **Desventajas sintéticas:**
-  * Nylon: pierde 5% fuerza mojado
-  * Polietileno: poco resistente a abrasión
-  * Poliéster: no flota
-- **Fibras naturales vs sintéticas:** Naturales se deterioran por descomposición/moho, NO para aplicaciones críticas
+### Pauta, hoja 3 · R10, catálogo de la fase 3
 
----
+| Acción de la ficha | Actividad | Evidencia individual por opción elegida |
+|---|---|---|
+| Elegir y hacer de memoria | Retirar todo apoyo después de practicar. | Ejecuta al menos 20 opciones de la lista. Marcar «Memoria» por cada una. |
+| Describir el nombre | Nombrar el resultado. | Identifica el nudo. Un alias no da un segundo crédito. |
+| Explicar la utilidad | Resolver o describir un caso. | Expresa para qué sirve. |
+| Explicar las limitaciones | Mostrar o anticipar un fallo. | Indica dónde puede fallar o cuándo se evita. |
+| Hacer el informe | Preparar una entrada por cada nudo elegido. | Verificar por separado en cada entrada la descripción, la utilidad y las limitaciones antes de marcar «Informe». |
 
-## Requisito DSA 6: Texto bíblico sobre cuerdas (Eclesiastés 4:12)
-**Estado:** ⏳ Pendiente
-**Ubicación en manual GO!:** Sección "¿SABÍAS QUE? La sabiduría de las cuerdas"
-**Conceptos a incluir:**
-- "Y si alguno prevaleciere contra uno, dos le resistirán; y cordón de tres dobleces no se rompe pronto." (Eclesiastés 4:12)
-- Principio de unidad y trabajo en equipo
-- Analogía espiritual
+Para cada fila de la tabla siguiente se aplican las cinco comprobaciones anteriores. La señal visual complementa la observación del proceso. Una foto, un modelo ajeno o la sola identificación no acreditan ejecución. Los ocho grupos siguen el orden de la edición en español.
 
----
+| Opción | Sección de R10 y ejercicio | Señal para revisar la ejecución |
+|---|---|---|
+| 01 Simple | Elementales · ojal de cartón | Una pasada y extremo visible. |
+| 02 Ocho | Elementales · cambiar el tope | Dos lóbulos. |
+| 03 Fraile | Elementales · tope decorativo | Pasadas contiguas y ordenadas. |
+| 04 Llano, verdadero o derecho | Unión · cerrar un paquete | Cruces opuestos y salidas paralelas. |
+| 05 Grupo de calabrote o Carrick | Unión · seguir figura 30-IV | Segundo cabo sin cruce interno en el ojo del primero. |
+| 06 Grupo de calabrote doble | Unión · comparar figura 31-IV | Segundo ojo entretejido con cruce propio. |
+| 07 Pescador | Unión · prolongar un cordel | Dos simples que se encuentran. |
+| 08 Pescador doble | Unión · cerrar un anillo | Dos vueltas por cada lado. |
+| 09 Cazador o Hunter | Unión · enlazar dos colores | Dos simples entrelazados. |
+| 10 Falso | Unión · reproducir el error del llano | Cruces en el mismo sentido y puntas torcidas. |
+| 11 Cirujano | Unión · cerrar un paquete | Primer cruce doble y cierre opuesto. |
+| 12 Ancla | Anclaje · atar a una argolla | Primer cote bajo ambas vueltas. |
+| 13 Constrictor | Anclaje · cerrar bolsa | Medio nudo aprisionado. |
+| 14 Vuelta de ballestrinque | Anclaje · empezar una amarra | Diagonal sobre dos vueltas. |
+| 15 As de guía corredizo | Anclaje · ajustar al tubo | El firme se mueve dentro de la gaza fija. |
+| 16 Corredizo | Anclaje · variar el diámetro | El lazo se reduce al tirar del firme. |
+| 17 Vuelta de braza | Anclaje · reunir varillas | Chicote retorcido sobre su propio tramo. |
+| 18 Vuelta redonda | Anclaje · aumentar el roce | Rodeo de la figura B. Los cotes ilustran un cierre. |
+| 19 As de guía o bolina | Salvamento · gaza en mesa | El collar rodea el firme y el lazo conserva su tamaño. |
+| 20 As de guía doble | Salvamento · doblar el cordel | Dos gazas fijas en la variante por seno. |
+| 21 Mariposa | Salvamento · marcar el centro | Lazo intermedio y alas parejas. |
+| 22 Prusik | Salvamento · probar el roce | Espiras contiguas, corre flojo y agarra bajo tensión manual. |
+| 23 Silla de bombero | Salvamento · dos lazos en mesa | Un bloqueo por lazo. |
+| 24 Dinámico, media vuelta de ballestrinque, UIAA o HMS (Halbmastwurfsicherung) | Salvamento · modelo en argolla | La vuelta bascula al invertir la tracción. |
+| 25 Dogal de verdugo o de la horca | Izamiento · distinguir el collar en un modelo pequeño | Espiras juntas. Solo se registra si lo ejecuta de memoria bajo supervisión en mesa. |
+| 26 Vuelta o zarpa de gato | Izamiento · presentar los ojos en un lápiz | Ambos ojos en el soporte y torsiones parejas. |
+| 27 Vuelta de escota | Izamiento · unir cordeles | Dos ramas abrazadas y chicotes al mismo lado. |
+| 28 Cuadrado | Ornamentales · entretejer dos colores | Cuatro esquinas y cierre por el primer seno. |
+| 29 Encapilladura | Ornamentales · simular un mástil | Tres lazos y centro abierto. |
+| 30 Único | Sujetar · anilla sin anzuelo | Espiras sobre ambos tramos en la interpretación Uni. |
+| 31 Margarita | Acortamiento · plegar sin cortar | Dos senos retenidos con tensión suave. |
 
-## Requisito DSA 7: Hacer empalmes (corto, ojo de águila, piña acollador, etc.)
-**Estado:** ⏳ Pendiente
-**Ubicación en manual GO!:** Sección "PRÁCTICA - ¡Hazlo!" + Sección "EMPALMES Y REMATES"
-**Conceptos a incluir:**
-- Empalme corto
-- Empalme ojo de águila
-- Empalme piña acollador
-- Remate piña de rosa doble / Matthew Walker
-- Piña simple
-- Cola de puerco
+## Dudas, variantes y publicación
 
-**Nota:** Incluir diagramas paso a paso e imágenes de knots3d.com
-
----
-
-## Requisito DSA 8: Fabricar cuerdas de materiales naturales (3 hebras + trenzado triple)
-**Estado:** ⏳ Pendiente
-**Ubicación en manual GO!:** Sección "PRÁCTICA - ¡Hazlo!" + Sección "FABRICANDO TU PROPIA CUERDA"
-**Conceptos a incluir:**
-- Cómo trenzar 3 hebras
-- Cómo hacer trenzado triple
-- Materiales naturales disponibles
-- Proceso paso a paso
-
----
-
-## Requisito DSA 9: 3 plantas para confección de cuerdas
-**Estado:** ⏳ Pendiente
-**Ubicación en manual GO!:** Sección "MATERIALES NATURALES - De la naturaleza a tu mano"
-**Conceptos a incluir:**
-- **Bambú:** Fibra ecológica, suave, antibacteriana, repelente UV, procesada con vapor
-- **Cáñamo:** 90% cuerdas/velas navegación hasta s.XIX, resistente a humedad
-- **Esparto:** Hierba perenne 1m altura, para sogas, alpargatas, cestos, estropajos
-
----
-
-## Requisito DSA 10: Hacer 20 nudos de memoria + uso y limitaciones
-**Estado:** ⏳ Pendiente
-**Ubicación en manual GO!:** Secciones por categoría:
-- "NUDOS ELEMENTALES - Los básicos que debes dominar"
-- "NUDOS DE UNIÓN - Conectando cuerdas"
-- "NUDOS DE ANCLAJE - Asegurando tu posición"
-- "NUDOS DE SALVAMENTO - Para emergencias"
-- "NUDOS DE IZAMIENTO - Levantando cargas"
-- "NUDOS ORNAMENTALES - Arte con cuerdas"
-- "NUDOS DE SUJETAR - Fijando objetos"
-- "NUDOS DE ACORTAMIENTO - Ajustando longitud"
-
-**Conceptos a incluir por cada nudo:**
-- Nombre del nudo
-- ¿Para qué sirve? (uso práctico)
-- ¿Cuándo NO usarlo? (limitaciones)
-- Dificultad (fácil/medio/avanzado)
-- Diagrama paso a paso
-
----
-
-## Requisito DSA 11: Hacer amarras (cuadrada, diagonal, paralela, continua simple/doble)
-**Estado:** ⏳ Pendiente
-**Ubicación en manual GO!:** Sección "AMARRAS - Construyendo estructuras"
-**Conceptos a incluir:**
-- **Amarra cuadrada:** Para construcciones con palos a 90°, inicia con ballestrinque, finaliza con llano
-- **Amarra diagonal:** Para construcciones con palos en ángulos distintos
-- **Amarra paralela/redonda:** Extender postes, para asta bandera
-- **Amarra continua simple:** Unir varios troncos con vuelta simple, para mesas
-- **Amarra continua doble:** Como simple + cote en cada unión
-
-**Nota:** Incluir diagramas de cada amarra con aplicaciones prácticas
-
----
-
-## Requisito DSA 12: Hacer cuadro con al menos 25 nudos
-**Estado:** ⏳ Pendiente
-**Ubicación en manual GO!:** Sección "PRÁCTICA - ¡Hazlo!" (actividad final)
-**Conceptos a incluir:**
-- Instrucciones para crear tablero de nudos
-- Materiales necesarios
-- Cómo montar y etiquetar cada nudo
-- Ejemplo de diseño de cuadro
-
----
-
-## RESUMEN DE COBERTURA
-**Total requisitos DSA:** 12
-**Requisitos cubiertos:** 12/12 (100%) ✅
-**Estado general:** ✅ COMPLETADO
-
----
-
-## ESTRUCTURA FINAL DEL MANUAL GO!
-
-1. **Portada:** Título + Logo + Datos técnicos ✅
-2. **¿CONOCES? El mundo de los nudos y amarras** (Intro + Req 3) ✅
-3. **TIPOS DE CUERDAS** (Req 3 - estáticas/dinámicas) ✅
-4. **MATERIALES** (Req 4, 5 - fibras sintéticas/naturales) ✅
-5. **MATERIALES NATURALES** (Req 9 - bambú, cáñamo, esparto) ✅
-6. **VOCABULARIO ESENCIAL** (Req 1 - términos técnicos) ✅
-7. **CUIDANDO TU CUERDA** (Req 2 - mantenimiento) ✅
-8. **¿SABÍAS QUE? La sabiduría bíblica** (Req 6 - Eclesiastés 4:12) ✅
-9. **NUDOS POR CATEGORÍA** (Req 10 - 20+ nudos) ✅
-   - Elementales
-   - Unión
-   - Anclaje
-   - Salvamento
-   - Izamiento
-   - Ornamentales
-   - Sujetar
-   - Acortamiento
-10. **EMPALMES Y REMATES** (Req 7 - 6 técnicas) ✅
-11. **AMARRAS - Construyendo estructuras** (Req 11 - 5 amarras) ✅
-12. **FABRICANDO TU PROPIA CUERDA** (Req 8 - 3 hebras + trenzado triple) ✅
-13. **PRÁCTICA - ¡Hazlo!** (Actividades de evaluación) ✅
-14. **Referencias y recursos** ✅
-
----
-
-*Última actualización: 2025-01-28*
-*Estado: ✅ MANUAL ESTILO GO! COMPLETADO*
-*Próximo paso: Crear respuestas personales en jvargas/*
+- **7d sigue abierto.** Ambas fichas dicen «Un remate piña de rosa doble un nudo de Mathew Walker». Falta la conjunción. No se infiere que sea obligatorio hacer ambos, que baste elegir uno ni que sean sinónimos. La [orientación de la DSA del 22 de junio de 2018](https://www.adventistas.org/es/conquistadores/especialidades/) reserva a la División la interpretación de los requisitos. Se puede canalizar la consulta por el Campo. No se contactó a terceros.
+- **1b, 1d y 7c–f.** La ficha enumera términos sin dibujos. Se explicitan las acepciones didácticas. El [manual peruano, p. 25](https://online.flipbuilder.com/dnqq/ejgx/files/basic-html/page25.html) emplea acollador para el retorno tejido. La Prefectura Naval Argentina, figs. 24–28 del cap. V, llama acollador a una secuencia similar a la de Matthew Walker en Verrill, figs. 131–133. Las denominaciones de piña sencilla y cola de puerco también se superponen. Distinguir la salida hacia arriba, hacia el firme y el retorno tejido. Confirmar la variante cuando el Campo use otra convención.
+- **10.** La ficha separa los calabrotes. La guía diferencia los recorridos de las figuras 30 y 31 del cap. IV de la Prefectura. Algunas referencias llaman Carrick al doble. Se identifica la variante por seno del as de guía doble y se adopta Uni para «único» según la [lámina de taller de Maranatha, p. 11](https://acgclubmaranatha.wordpress.com/wp-content/uploads/2014/05/maranatha-go-guc3ada-de-nudos-y-amarras-i.pdf#page=11). Esas equivalencias no constituyen una interpretación oficial. La vuelta de escota queda en el grupo de izamiento que usa la ficha, aunque su función es unir cabos.
+- **11d–e.** El manual nombra las continuas sin ilustrarlas. El taller sigue las láminas de Maranatha, pp. 14 y 15, y la foto de Lwan98. El [desarrollo auxiliar de CAXAS, mayo de 2023](../../pdfs/Nudos%20y%20Amarras.pdf#page=14) propone añadir un cote por unión y restringe R8 a fibras naturales. No se usa como fuente de requisitos.
+- **Recursos.** La guía reúne las referencias técnicas y botánicas con fechas, y acredita las figuras junto a cada imagen. Los seis archivos `verrill-*.gif` son láminas estáticas sin modificar de la [segunda edición revisada de Verrill, edición digital de 2004](https://www.gutenberg.org/ebooks/13510). La [política de Knots 3D](https://knots3d.com/faq) permite enlazar y exige permiso individual para reproducir capturas. No consta autorización de publicación web. Esta guía ya no las incorpora. Antes de publicar el sitio completo queda revisar los archivos anteriores de `assets/` y su uso en `jvargas/`, fuera del alcance de esta revisión.
