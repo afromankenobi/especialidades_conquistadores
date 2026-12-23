@@ -12,29 +12,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
-    <!-- Mermaid.js -->
-    <script src="https://cdn.jsdelivr.net/npm/mermaid@11.12.1/dist/mermaid.min.js" integrity="sha256-GYsZRC+G8LRqF+VtOr90TDooo0J+ZvqNraO1iad7q8w=" crossorigin="anonymous"></script>
-    <script>
-      document.addEventListener('DOMContentLoaded', function() {
-        if (typeof mermaid !== 'undefined') {
-          mermaid.initialize({ startOnLoad: false, theme: 'dark', securityLevel: 'loose' });
-          document.querySelectorAll('pre code.language-mermaid').forEach(function(cb) {
-            var pre = cb.parentElement;
-            var div = document.createElement('div');
-            div.className = 'mermaid';
-            div.textContent = cb.textContent;
-            pre.parentElement.replaceChild(div, pre);
-          });
-          document.querySelectorAll('pre.mermaid').forEach(function(pb) {
-            var div = document.createElement('div');
-            div.className = 'mermaid';
-            div.textContent = pb.textContent;
-            pb.parentElement.replaceChild(div, pb);
-          });
-          mermaid.run();
-        }
-      });
-    </script>
+    {% include mermaid.html theme="dark" %}
 
     <style>
       :root {
